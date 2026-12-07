@@ -34,5 +34,5 @@
 ### 📫 Связаться со мной
 
 - **Telegram:** [@Nadik_VL](https://t.me)
-- **Портфолио (Google Sites):** [https://google.com](https://google.com)
-- **Email:** nadik09041993@gmail.com
+- **Портфолио (Google Sites):** [sites.google.com/view/nadik-vl](https://sites.google.com/view/nadik-vl)
+- **Email:** nad.vl.promise@gmail.com
